@@ -1,3 +1,8 @@
 {
-  "/page": "app/page.js"
+  "/projects/page": "app/projects/page.js",
+  "/meeting/[projectId]/page": "app/meeting/[projectId]/page.js",
+  "/api/meeting/ask/route": "app/api/meeting/ask/route.js",
+  "/api/projects/[id]/intelligence/route": "app/api/projects/[id]/intelligence/route.js",
+  "/projects/[projectId]/page": "app/projects/[projectId]/page.js",
+  "/api/projects/route": "app/api/projects/route.js"
 }

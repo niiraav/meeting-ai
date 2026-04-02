@@ -8,6 +8,7 @@ const TYPE_STYLES: Record<FlashType, { bg: string; color: string }> = {
   CONFLICT:   { bg: '#1f1010', color: '#f87171' },
   DECISION:   { bg: '#0f1e15', color: '#4ade80' },
   PROGRESS:   { bg: '#0e1a1e', color: '#22d3ee' },
+  SCOPE:      { bg: '#1e1020', color: '#c084fc' },
 }
 
 interface Props {

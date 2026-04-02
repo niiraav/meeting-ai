@@ -29,8 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           margin: 0,
           padding: 0,
           background: '#0a0a0a',
-          height: '100dvh',
-          overflow: 'hidden',
+          minHeight: '100dvh',
+          overflowX: 'hidden',
           fontFamily:
             '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
         }}

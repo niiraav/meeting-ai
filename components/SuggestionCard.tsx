@@ -4,10 +4,11 @@ interface Props {
   label: string
   content: string
   tag?: string
+  meetingReference?: string
   onTap: () => void
 }
 
-export default function SuggestionCard({ label, content, tag, onTap }: Props) {
+export default function SuggestionCard({ label, content, tag, meetingReference, onTap }: Props) {
   return (
     <button
       onClick={onTap}
@@ -19,35 +20,52 @@ export default function SuggestionCard({ label, content, tag, onTap }: Props) {
         borderRadius: 16,
       }}
     >
-      <div className="flex items-center justify-between mb-2">
-        <span
-          style={{
-            fontSize: 10,
-            fontWeight: 600,
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
-            color: '#818cf8',
-            background: '#1a1f3a',
-            padding: '3px 8px',
-            borderRadius: 4,
-          }}
-        >
-          {label}
-        </span>
-        {tag && (
+        <div className="flex items-center justify-between mb-2">
           <span
             style={{
               fontSize: 10,
-              color: '#555',
-              background: '#1a1a1a',
+              fontWeight: 600,
+              letterSpacing: '0.1em',
+              textTransform: 'uppercase',
+              color: '#818cf8',
+              background: '#1a1f3a',
               padding: '3px 8px',
               borderRadius: 4,
             }}
           >
-            {tag}
+            {label}
           </span>
+          {tag && (
+            <span
+              style={{
+                fontSize: 10,
+                color: '#555',
+                background: '#1a1a1a',
+                padding: '3px 8px',
+                borderRadius: 4,
+              }}
+            >
+              {tag}
+            </span>
+          )}
+        </div>
+        
+        {meetingReference && (
+          <div
+            style={{
+              fontSize: 10,
+              color: '#818cf8',
+              background: '#1a1a2e',
+              padding: '2px 6px',
+              borderRadius: 12,
+              marginBottom: 8,
+              display: 'inline-block',
+              alignSelf: 'flex-start'
+            }}
+          >
+            ↩ {meetingReference}
+          </div>
         )}
-      </div>
       <p
         style={{
           fontSize: 15,

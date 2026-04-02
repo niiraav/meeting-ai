@@ -77,9 +77,9 @@ export default function SuggestionDeck({ suggestions, isRecording, onStartMeetin
   if (!suggestions) return null
 
   const cards = [
-    { label: 'FOLLOW-UP', content: suggestions.followUp },
-    { label: 'WHAT TO SAY', content: suggestions.whatToSay },
-    { label: 'DEEPER', content: suggestions.deeper },
+    { label: 'FOLLOW-UP', content: suggestions.followUp, reference: suggestions.meetingReference },
+    { label: 'WHAT TO SAY', content: suggestions.whatToSay, reference: suggestions.meetingReference },
+    { label: 'DEEPER', content: suggestions.deeper, reference: suggestions.meetingReference },
   ]
 
   return (
@@ -94,6 +94,7 @@ export default function SuggestionDeck({ suggestions, isRecording, onStartMeetin
             key={card.label}
             label={card.label}
             content={card.content}
+            meetingReference={card.reference}
             onTap={() =>
               setExpandedCard({
                 label: card.label,
